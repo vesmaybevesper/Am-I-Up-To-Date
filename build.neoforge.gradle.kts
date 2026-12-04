@@ -162,8 +162,8 @@ dependencies {
 	} else {
 		compileOnly("de.keksuccino:rinku-neoforge:${property("deps.rinku")}")
 	}
-	implementation("com.alibaba.fastjson2:fastjson2:2.0.65")
-	jarJar("com.alibaba.fastjson2:fastjson2:2.0.65")
+	implementation("com.alibaba.fastjson2:fastjson2:2.0.66")
+	jarJar("com.alibaba.fastjson2:fastjson2:2.0.66")
 	// implementation(libs.moulberry.mixinconstraints)
 	// jarJar(libs.moulberry.mixinconstraints)
 }

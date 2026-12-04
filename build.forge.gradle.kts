@@ -112,8 +112,8 @@ dependencies {
 	implementation("maven.modrinth:yacl:${property("deps.yet_another_config_lib_v3")}")
 	compileOnly("maven.modrinth:fancymenu:${property("deps.fancymenu")}")
 	compileOnly("de.keksuccino:rinku-forge:${property("deps.rinku")}")
-	implementation("com.alibaba.fastjson2:fastjson2:2.0.65")
-	jarJar("com.alibaba.fastjson2:fastjson2:2.0.65")
+	implementation("com.alibaba.fastjson2:fastjson2:2.0.66")
+	jarJar("com.alibaba.fastjson2:fastjson2:2.0.66")
 
 	// implementation(libs.moulberry.mixinconstraints)
 	// jarJar(libs.moulberry.mixinconstraints)
