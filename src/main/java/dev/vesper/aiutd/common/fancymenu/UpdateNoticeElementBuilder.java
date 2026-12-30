@@ -23,8 +23,8 @@ import net.minecraft.network.chat.Component;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 //? <=26.2{
-//import org.lwjgl.glfw.GLFW;
-//?}
+/*import org.lwjgl.glfw.GLFW;
+*///?}
 
 public class UpdateNoticeElementBuilder extends ElementBuilder<UpdateNoticeElement, UpdateNoticeEditorElement<?,?>> {
 
@@ -69,8 +69,8 @@ public class UpdateNoticeElementBuilder extends ElementBuilder<UpdateNoticeEleme
 		//? >=1.21.11{
 		long window = Minecraft.getInstance().getWindow().handle();
 		//?} <= 1.21.1{
-		//long window = Minecraft.getInstance().getWindow().getWindow();
-		//?}
+		/*long window = Minecraft.getInstance().getWindow().getWindow();
+		*///?}
 
 		//? <26.3{
         /*return GLFW.glfwGetMouseButton(window, GLFW.GLFW_MOUSE_BUTTON_LEFT) == GLFW.GLFW_PRESS

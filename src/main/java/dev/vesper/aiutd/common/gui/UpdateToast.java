@@ -65,8 +65,8 @@ public class UpdateToast implements Toast {
 		//? if >=1.21.11 {
 		graphics.blitSprite(RenderPipelines.GUI_TEXTURED, Identifier.fromNamespaceAndPath(AIUTD.MOD_ID, "update"),  width() / 16 - 5, (height() / 2) - 10, 20, 20);
 		//?} 1.21.5 || 1.21.2 {
-		//graphics.blitSprite(RenderType::guiTextured, Identifier.fromNamespaceAndPath(AIUTD.MOD_ID, "update"), width() / 16 - 5, (height() / 2) - 10, 20, 20);
-		//?}
+		/*graphics.blitSprite(RenderType::guiTextured, Identifier.fromNamespaceAndPath(AIUTD.MOD_ID, "update"), width() / 16 - 5, (height() / 2) - 10, 20, 20);
+		*///?}
 
 		int textX = 32;
 		int titleY = h / 2 - font.lineHeight - 1;

@@ -252,22 +252,22 @@ public class FastJsonConfigSerializer<T> extends ConfigSerializer<T> {
 			//? >=1.21.5{
 			Number n = num.asNumber().get();
 			//?} <=1.21.4{
-			//Number n = num.getAsNumber();
-			 //?}
+			/*Number n = num.getAsNumber();
+			 *///?}
 			return n;
 		}
 		if (tag instanceof StringTag str) {
 			//? >=1.21.5{
 			return str.asString().toString();
 			//?} <=1.21.4{
-			//return str.getAsString();
-			 //?}
+			/*return str.getAsString();
+			 *///?}
 		}
 		//? >=1.21.5{
 		return tag.asString().toString();
 		//?} <=1.21.4{
-		//return tag.getAsString();
-		 //?}
+		/*return tag.getAsString();
+		 *///?}
 	}
 
 	private static CompoundTag jsonToTag(JSONObject obj) {

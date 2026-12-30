@@ -48,8 +48,8 @@ public class NeoforgeEntrypoint {
 				//? >=26.1{
 				Minecraft.getInstance().player.sendSystemMessage(Component.translatable("aiutd.msgsIgnored"));
 				//?} <= 1.21.11{
-				//Minecraft.getInstance().player.displayClientMessage(Component.translatable("aiutd.msgsIgnored"), false);
-				//?}
+				/^Minecraft.getInstance().player.displayClientMessage(Component.translatable("aiutd.msgsIgnored"), false);
+				^///?}
 				EndUserConfig.shouldIgnore = true;
 				EndUserConfig.USERCONFIG.save();
 				return 1;

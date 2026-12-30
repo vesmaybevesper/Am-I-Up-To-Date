@@ -59,8 +59,8 @@ public class ChatMessages {
 		ClickEvent clickEvent = new ClickEvent.RunCommand("/shouldIgnore");
 		return Component.translatable("aiutd.msg.ignoreClickable").setStyle(Style.EMPTY.withClickEvent(clickEvent).withUnderlined(true).withColor(TextColor.fromLegacyFormat(Utils.ignoreMsgColor)));
 		//?} <=1.21.4{
-		//return Component.translatable("aiutd.msg.ignoreClickable").setStyle(Style.EMPTY.withClickEvent(new ClickEvent(ClickEvent.Action.RUN_COMMAND, "/shouldIgnore")).withUnderlined(true).withColor(TextColor.fromLegacyFormat(Utils.ignoreMsgColor)));
-		//?}
+		/*return Component.translatable("aiutd.msg.ignoreClickable").setStyle(Style.EMPTY.withClickEvent(new ClickEvent(ClickEvent.Action.RUN_COMMAND, "/shouldIgnore")).withUnderlined(true).withColor(TextColor.fromLegacyFormat(Utils.ignoreMsgColor)));
+		*///?}
 	}
 
 	//? fabric{
