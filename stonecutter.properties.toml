@@ -1,4 +1,4 @@
-loomx.loom_version="1.19-SNAPSHOT"
+loomx.loom_version="1.20-SNAPSHOT"
 
 mod.id = "aiutd"
 mod.name = "Am I Up To Date?"
@@ -23,7 +23,7 @@ name = "VesMaybeVesper"
 
 
 [fabric]
-deps.fabric-loader = "0.19.3"
+deps.fabric-loader = "0.20.1"
 
 [fabric."1.20.1"]
 deps.minecraft = "1.20.1"
